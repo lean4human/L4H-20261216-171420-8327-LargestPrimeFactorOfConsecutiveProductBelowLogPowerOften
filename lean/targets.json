@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-171420-8327-LargestPrimeFactorOfConsecutiveProductBelowLogPowerOften",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b5a6b3e9482a02a456f8870e29aae39c6b563f354db71d5e0388738539d68c15",
+      "source": {
+        "revision": "8f25ca53becef53706e0c8427dd85ffe67c6aa6a",
+        "path": "README.md",
+        "sha256": "86cf1b99bac7a08a3cb2a9644a2b490761a1bceb93f66b5802a3a032420736ac",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 27, PDF p. 3, first displayed inequality after equation (4) in the paragraph beginning “On very flimsy probabilistic grounds I conjecture”.",
+        "prior_credit": "Paul Erdős proposed the infinitely-often upper bound in the cited paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, there are infinitely many integers $n\\ge 2$ such that\n\n$$P(n(n+1))<(\\log n)^{2+\\varepsilon}.$$",
+          "title": "Erdős Problem 368 on an infinitely-often upper bound for the largest prime factor of adjacent products",
+          "value": "A proof would give infinitely many pairs of consecutive integers whose prime factors all lie below the proposed logarithmic threshold for each positive exponent increment."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，都有无穷多个整数 $n\\ge 2$ 满足\n\n$$P(n(n+1))<(\\log n)^{2+\\varepsilon}$$。",
+          "title": "埃尔德什问题 368 相邻整数乘积最大素因子的无穷多次上界",
+          "value": "一个证明将说明，无论取多小的正指数增量，都有无穷多对相邻整数，其全部素因子都低于所猜测的对数幂阈值。"
+        }
+      }
+    }
+  }
 }
